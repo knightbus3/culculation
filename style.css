@@ -1,0 +1,37 @@
+body{
+    background-color: rgb(180, 224, 245);
+    text-align: center;
+}
+
+input{
+    width: 100px;
+    height: 60px;
+    font-size: 45px;
+    text-align: center;
+    left: 100%;
+}
+
+
+.question{
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-size: 50px;
+    transform: translateY(-20%);
+}
+.question #countdown{
+    font-size: 20px;
+    transform: translate(-200%,180%);
+}
+
+.equal{
+    padding: 0 20px;
+}
+
+#result{
+    height: 50px;
+    font-size: 40px;
+    color: rgb(14, 18, 252);
+}
